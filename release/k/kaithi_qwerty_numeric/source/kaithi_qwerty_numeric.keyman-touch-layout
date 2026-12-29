@@ -1,0 +1,185 @@
+{
+  "phone": {
+    "displayUnderlying": true,
+    "font": "Noto Sans Kaithi",
+    "fontsize": "1em",
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {"id": "K_Q", "text": "𑂍𑂺"},
+              {"id": "K_W", "text": "𑂫"},
+              {"id": "K_E", "text": "𑂉", "sk": [{"id": "K_E", "text": "𑂊", "layer": "shift"}]},
+              {"id": "K_R", "text": "𑂩", "sk": [{"id": "K_R", "text": "𑂚", "layer": "shift"}, {"id": "U_1109C", "text": "𑂜"}]},
+              {"id": "K_T", "text": "𑂞", "sk": [{"id": "U_1109F", "text": "𑂟"}, {"id": "K_T", "text": "𑂗", "layer": "shift"}, {"id": "U_11098", "text": "𑂘"}]},
+              {"id": "K_Y", "text": "𑂨"},
+              {"id": "K_U", "text": "𑂇", "sk": [{"id": "K_U", "text": "𑂈", "layer": "shift"}]},
+              {"id": "K_I", "text": "𑂅", "sk": [{"id": "K_I", "text": "𑂆", "layer": "shift"}]},
+              {"id": "K_O", "text": "𑂋", "sk": [{"id": "K_O", "text": "𑂌", "layer": "shift"}]},
+              {"id": "K_P", "text": "𑂣", "sk": [{"id": "U_110A4", "text": "𑂤"}]}
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {"id": "K_A", "text": "𑂃", "sk": [{"id": "K_A", "text": "𑂄", "layer": "shift"}]},
+              {"id": "K_S", "text": "𑂮", "sk": [{"id": "K_S", "text": "𑂬", "layer": "shift"}, {"id": "U_110AD", "text": "𑂭"}]},
+              {"id": "K_D", "text": "𑂠", "sk": [{"id": "U_110A1", "text": "𑂡"}, {"id": "K_D", "text": "𑂙", "layer": "shift"}, {"id": "U_1109B", "text": "𑂛"}]},
+              {"id": "K_F", "text": "𑂤"},
+              {"id": "K_G", "text": "𑂏", "sk": [{"id": "U_11090", "text": "𑂐"}]},
+              {"id": "K_H", "text": "𑂯", "sk": [{"id": "K_H", "text": "𑂂", "layer": "shift"}]},
+              {"id": "K_J", "text": "𑂔", "sk": [{"id": "U_11095", "text": "𑂕"}]},
+              {"id": "K_K", "text": "𑂍", "sk": [{"id": "U_1108E", "text": "𑂎"}]},
+              {"id": "K_L", "text": "𑂪"}
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {"id": "K_SHIFT", "text": "*Shift*", "sp": 1, "width": 150, "nextlayer": "shift"},
+              {"id": "K_Z", "text": "𑂔𑂺"},
+              {"id": "K_X", "text": "𑂹"},
+              {"id": "K_C", "text": "𑂒", "sk": [{"id": "U_11093", "text": "𑂓"}]},
+              {"id": "K_V", "text": "𑂫"},
+              {"id": "K_B", "text": "𑂥", "sk": [{"id": "U_110A6", "text": "𑂦"}]},
+              {"id": "K_N", "text": "𑂢", "sk": [{"id": "K_N", "text": "𑂝", "layer": "shift"}, {"id": "U_11091", "text": "𑂑"}, {"id": "U_11096", "text": "𑂖"}]},
+              {"id": "K_M", "text": "𑂧", "sk": [{"id": "K_M", "text": "𑂁", "layer": "shift"}]},
+              {"id": "K_BKSP", "text": "*BkSp*", "sp": 1, "width": 150}
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {"id": "K_NUMERALS", "text": "१२३", "sp": 1, "width": 150, "nextlayer": "numeric"},
+              {"id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 100},
+              {"id": "K_SPACE", "text": " ", "width": 500},
+              {"id": "U_110C0", "text": "𑃀", "width": 100, "sk": [{"id": "U_110C1", "text": "𑃁"}, {"id": "U_110BE", "text": "𑂾"}, {"id": "U_110BF", "text": "𑂿"}]},
+              {"id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 150}
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {"id": "U_11080", "text": "𑂀"},
+              {"id": "U_11081", "text": "𑂁"},
+              {"id": "K_E", "text": "𑂊"},
+              {"id": "K_R", "text": "𑂚"},
+              {"id": "K_T", "text": "𑂗"},
+              {"id": "U_1109C", "text": "𑂜"},
+              {"id": "K_U", "text": "𑂈"},
+              {"id": "K_I", "text": "𑂆"},
+              {"id": "K_O", "text": "𑂌"},
+              {"id": "U_110BA", "text": "𑂺"}
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {"id": "K_A", "text": "𑂄"},
+              {"id": "K_S", "text": "𑂬"},
+              {"id": "K_D", "text": "𑂙"},
+              {"id": "U_110AD", "text": "𑂭"},
+              {"id": "U_11091", "text": "𑂑"},
+              {"id": "K_H", "text": "𑂂"},
+              {"id": "U_11096", "text": "𑂖"},
+              {"id": "U_11098", "text": "𑂘"},
+              {"id": "U_1109B", "text": "𑂛"}
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {"id": "K_SHIFT", "text": "*Shift*", "sp": 2, "width": 150, "nextlayer": "default"},
+              {"id": "U_1108E", "text": "𑂎"},
+              {"id": "U_11090", "text": "𑂐"},
+              {"id": "U_11093", "text": "𑂓"},
+              {"id": "U_11095", "text": "𑂕"},
+              {"id": "U_1109F", "text": "𑂟"},
+              {"id": "K_N", "text": "𑂝"},
+              {"id": "K_M", "text": "𑂁"},
+              {"id": "K_BKSP", "text": "*BkSp*", "sp": 1, "width": 150}
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {"id": "K_NUMERALS", "text": "१२३", "sp": 1, "width": 150, "nextlayer": "numeric"},
+              {"id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 100},
+              {"id": "K_SPACE", "text": " ", "width": 500},
+              {"id": "U_110C1", "text": "𑃁", "width": 100},
+              {"id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 150}
+            ]
+          }
+        ]
+      },
+      {
+        "id": "numeric",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {"id": "K_1", "text": "१"},
+              {"id": "K_2", "text": "२"},
+              {"id": "K_3", "text": "३"},
+              {"id": "K_4", "text": "४"},
+              {"id": "K_5", "text": "५"},
+              {"id": "K_6", "text": "६"},
+              {"id": "K_7", "text": "७"},
+              {"id": "K_8", "text": "८"},
+              {"id": "K_9", "text": "९"},
+              {"id": "K_0", "text": "०"}
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {"id": "U_110BD", "text": "𑂽"},
+              {"id": "U_110BC", "text": "𑂼"},
+              {"id": "U_110CD", "text": "𑃍"},
+              {"id": "U_110BB", "text": "𑂻"},
+              {"id": "U_110C0", "text": "𑃀"},
+              {"id": "U_110C1", "text": "𑃁"},
+              {"id": "U_110BE", "text": "𑂾"},
+              {"id": "U_110BF", "text": "𑂿"},
+              {"id": "U_110B9", "text": "𑂹"},
+              {"id": "U_110BA", "text": "𑂺"}
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {"id": "K_HYPHEN", "text": "-"},
+              {"id": "K_SLASH", "text": "/"},
+              {"id": "U_003A", "text": ":"},
+              {"id": "K_PERIOD", "text": "."},
+              {"id": "K_COMMA", "text": ","},
+              {"id": "U_003F", "text": "?"},
+              {"id": "U_0021", "text": "!"},
+              {"id": "U_0025", "text": "%"},
+              {"id": "K_BKSP", "text": "*BkSp*", "sp": 1, "width": 200}
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {"id": "T_ALPHA", "text": "𑂍𑂎", "sp": 1, "width": 150, "nextlayer": "default"},
+              {"id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 100},
+              {"id": "K_SPACE", "text": " ", "width": 500},
+              {"id": "U_0028", "text": "(", "width": 50},
+              {"id": "U_0029", "text": ")", "width": 50},
+              {"id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 150}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

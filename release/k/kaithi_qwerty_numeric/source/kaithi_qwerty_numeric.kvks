@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<visualkeyboard>
+  <header>
+    <version>10.0</version>
+    <kbdname>kaithi_qwerty_numeric</kbdname>
+    <flags/>
+  </header>
+  <encoding name="unicode" fontname="Noto Sans Kaithi" fontsize="12">
+    <layer shift="">
+      <key vkey="K_BKQUOTE">𑂺</key>
+      <key vkey="K_1">१</key>
+      <key vkey="K_2">२</key>
+      <key vkey="K_3">३</key>
+      <key vkey="K_4">४</key>
+      <key vkey="K_5">५</key>
+      <key vkey="K_6">६</key>
+      <key vkey="K_7">७</key>
+      <key vkey="K_8">८</key>
+      <key vkey="K_9">९</key>
+      <key vkey="K_0">०</key>
+      <key vkey="K_Q">𑂍𑂺</key>
+      <key vkey="K_W">𑂫</key>
+      <key vkey="K_E">𑂉</key>
+      <key vkey="K_R">𑂩</key>
+      <key vkey="K_T">𑂞</key>
+      <key vkey="K_Y">𑂨</key>
+      <key vkey="K_U">𑂇</key>
+      <key vkey="K_I">𑂅</key>
+      <key vkey="K_O">𑂋</key>
+      <key vkey="K_P">𑂣</key>
+      <key vkey="K_RBRKT">𑂾</key>
+      <key vkey="K_BKSLASH">𑂹</key>
+      <key vkey="K_A">𑂃</key>
+      <key vkey="K_S">𑂮</key>
+      <key vkey="K_D">𑂠</key>
+      <key vkey="K_F">𑂤</key>
+      <key vkey="K_G">𑂏</key>
+      <key vkey="K_H">𑂯</key>
+      <key vkey="K_J">𑂔</key>
+      <key vkey="K_K">𑂍</key>
+      <key vkey="K_L">𑂪</key>
+      <key vkey="K_Z">𑂔𑂺</key>
+      <key vkey="K_X">𑂹</key>
+      <key vkey="K_C">𑂒</key>
+      <key vkey="K_V">𑂫</key>
+      <key vkey="K_B">𑂥</key>
+      <key vkey="K_N">𑂢</key>
+      <key vkey="K_M">𑂧</key>
+    </layer>
+    <layer shift="S">
+      <key vkey="K_BKQUOTE">𑂀</key>
+      <key vkey="K_2">𑂻</key>
+      <key vkey="K_3">𑂽</key>
+      <key vkey="K_4">𑂼</key>
+      <key vkey="K_6">𑃍</key>
+      <key vkey="K_E">𑂊</key>
+      <key vkey="K_R">𑂚</key>
+      <key vkey="K_T">𑂗</key>
+      <key vkey="K_U">𑂈</key>
+      <key vkey="K_I">𑂆</key>
+      <key vkey="K_O">𑂌</key>
+      <key vkey="K_BKSLASH">𑃀</key>
+      <key vkey="K_A">𑂄</key>
+      <key vkey="K_S">𑂬</key>
+      <key vkey="K_D">𑂙</key>
+      <key vkey="K_H">𑂂</key>
+      <key vkey="K_N">𑂝</key>
+      <key vkey="K_M">𑂁</key>
+    </layer>
+  </encoding>
+</visualkeyboard>

@@ -1,0 +1,158 @@
+﻿c Kaithi QWERTY Numeric - Hinglish-style phonetic keyboard for Bhojpuri (Kaithi script)
+c Includes Devanagari numerals (0-9 -> U+0966..U+096F) per Unicode Kaithi unification
+c and Kaithi number-related signs (U+110BC, U+110BD, U+110CD).
+
+store(&VERSION) '10.0'
+store(&NAME) 'Kaithi QWERTY Numeric'
+store(&COPYRIGHT) 'Copyright © 2026 Krishna'
+store(&KEYBOARDVERSION) '1.0'
+store(&TARGETS) 'any'
+store(&VISUALKEYBOARD) 'kaithi_qwerty_numeric.kvks'
+store(&LAYOUTFILE) 'kaithi_qwerty_numeric.keyman-touch-layout'
+store(&MESSAGE) 'A Hinglish-style phonetic QWERTY keyboard for typing in the Kaithi script, including Devanagari digits and Kaithi number signs.'
+
+c All 35 Kaithi consonants (U+1108D..U+110AF)
+store(cons) U+1108D U+1108E U+1108F U+11090 U+11091 U+11092 U+11093 U+11094 U+11095 U+11096 U+11097 U+11098 U+11099 U+1109A U+1109B U+1109C U+1109D U+1109E U+1109F U+110A0 U+110A1 U+110A2 U+110A3 U+110A4 U+110A5 U+110A6 U+110A7 U+110A8 U+110A9 U+110AA U+110AB U+110AC U+110AD U+110AE U+110AF
+
+c Dependent vowel matras (excluding inherent 'a', which uses dk(a))
+store(matrakeys) 'AiIuUeEoO'
+store(matras)    U+110B0 U+110B1 U+110B2 U+110B3 U+110B4 U+110B5 U+110B6 U+110B7 U+110B8
+
+c Numeric digits (0-9 -> Devanagari digits ०-९, U+0966..U+096F)
+store(numkeys)   '0123456789'
+store(numdigits) U+0966 U+0967 U+0968 U+0969 U+096A U+096B U+096C U+096D U+096E U+096F
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+c --------------------------------------------------
+c 1. Touch layout return-to-letters key
+c --------------------------------------------------
++ [T_ALPHA] > nul
+
+c --------------------------------------------------
+c 2. Numeric Digits (0-9 -> ०-९)
+c --------------------------------------------------
++ any(numkeys) > index(numdigits, 1)
+
+c --------------------------------------------------
+c 3. Double-vowel upgrades after nukta + consonant
+c --------------------------------------------------
+any(cons) U+110BA dk(a) + 'a' > context(1) context(2) U+110B0
+any(cons) U+110BA dk(a) + 'A' > context(1) context(2) U+110B0
+any(cons) U+110BA dk(a) + 'i' > context(1) context(2) U+110B6
+any(cons) U+110BA dk(a) + 'u' > context(1) context(2) U+110B8
+any(cons) U+110BA U+110B1 + 'i' > context(1) context(2) U+110B2
+any(cons) U+110BA U+110B3 + 'u' > context(1) context(2) U+110B4
+
+c --------------------------------------------------
+c 4. Vowels / matras after nukta + consonant
+c --------------------------------------------------
+any(cons) U+110BA + 'a' > context(1) context(2) dk(a)
+any(cons) U+110BA + any(matrakeys) > context(1) context(2) index(matras, 3)
+
+c --------------------------------------------------
+c 5. Double-vowel upgrades after plain consonant
+c --------------------------------------------------
+any(cons) dk(a) + 'a' > index(cons, 1) U+110B0
+any(cons) dk(a) + 'A' > index(cons, 1) U+110B0
+any(cons) dk(a) + 'i' > index(cons, 1) U+110B6
+any(cons) dk(a) + 'u' > index(cons, 1) U+110B8
+any(cons) U+110B1 + 'i' > index(cons, 1) U+110B2
+any(cons) U+110B3 + 'u' > index(cons, 1) U+110B4
+
+c --------------------------------------------------
+c 6. Vowels / matras after plain consonant
+c --------------------------------------------------
+any(cons) + 'a' > index(cons, 1) dk(a)
+any(cons) + any(matrakeys) > index(cons, 1) index(matras, 2)
+
+c --------------------------------------------------
+c 7. Independent double-vowel upgrades
+c --------------------------------------------------
+U+11083 + 'a' > U+11084   c aa -> 𑂄
+U+11083 + 'i' > U+1108A   c ai -> 𑂊
+U+11083 + 'u' > U+1108C   c au -> 𑂌
+U+11085 + 'i' > U+11086   c ii -> 𑂆
+U+11087 + 'u' > U+11088   c uu -> 𑂈
+
+c --------------------------------------------------
+c 8. Standalone independent vowels
+c --------------------------------------------------
++ 'a' > U+11083   c 𑂃
++ 'A' > U+11084   c 𑂄
++ 'i' > U+11085   c 𑂅
++ 'I' > U+11086   c 𑂆
++ 'u' > U+11087   c 𑂇
++ 'U' > U+11088   c 𑂈
++ 'e' > U+11089   c 𑂉
++ 'E' > U+1108A   c 𑂊
++ 'o' > U+1108B   c 𑂋
++ 'O' > U+1108C   c 𑂌
+
+c --------------------------------------------------
+c 9. Aspirated & nasal digraph consonants
+c --------------------------------------------------
+U+1108D + 'h' > U+1108E   c kh -> 𑂎
+U+1108F + 'h' > U+11090   c gh -> 𑂐
+U+110A2 + 'g' > U+11091   c ng -> 𑂑
+U+11092 + 'h' > U+11093   c ch -> 𑂓
+U+11094 + 'h' > U+11095   c jh -> 𑂕
+U+110A2 + 'y' > U+11096   c ny -> 𑂖
+U+11097 + 'h' > U+11098   c Th -> 𑂘
+U+11099 + 'h' > U+1109B   c Dh -> 𑂛
+U+1109A + 'h' > U+1109C   c Rh -> 𑂜
+U+1109E + 'h' > U+1109F   c th -> 𑂟
+U+110A0 + 'h' > U+110A1   c dh -> 𑂡
+U+110A3 + 'h' > U+110A4   c ph -> 𑂤
+U+110A5 + 'h' > U+110A6   c bh -> 𑂦
+U+110AE + 'h' > U+110AC   c sh -> 𑂬
+U+110AC + 'h' > U+110AD   c Sh -> 𑂭
+
+c --------------------------------------------------
+c 10. Base consonants
+c --------------------------------------------------
++ 'k' > U+1108D   c 𑂍 KA
++ 'g' > U+1108F   c 𑂏 GA
++ 'c' > U+11092   c 𑂒 CA
++ 'j' > U+11094   c 𑂔 JA
++ 'T' > U+11097   c 𑂗 TTA
++ 'D' > U+11099   c 𑂙 DDA
++ 'R' > U+1109A   c 𑂚 DDDHA
++ 'N' > U+1109D   c 𑂝 NNA
++ 't' > U+1109E   c 𑂞 TA
++ 'd' > U+110A0   c 𑂠 DA
++ 'n' > U+110A2   c 𑂢 NA
++ 'p' > U+110A3   c 𑂣 PA
++ 'f' > U+110A4   c 𑂤 PHA
++ 'b' > U+110A5   c 𑂥 BA
++ 'm' > U+110A7   c 𑂧 MA
++ 'y' > U+110A8   c 𑂨 YA
++ 'r' > U+110A9   c 𑂩 RA
++ 'l' > U+110AA   c 𑂪 LA
++ 'v' > U+110AB   c 𑂫 VA
++ 'w' > U+110AB   c 𑂫 VA
++ 's' > U+110AE   c 𑂮 SA
++ 'S' > U+110AC   c 𑂬 SHA
++ 'h' > U+110AF   c 𑂯 HA
++ 'q' > U+1108D U+110BA   c 𑂍𑂺 QA (KA + nukta)
++ 'z' > U+11094 U+110BA   c 𑂔𑂺 ZA (JA + nukta)
+
+c --------------------------------------------------
+c 11. Diacritics, number signs, and punctuation
+c --------------------------------------------------
++ '~' > U+11080   c 𑂀 Candrabindu
++ 'M' > U+11081   c 𑂁 Anusvara
++ 'H' > U+11082   c 𑂂 Visarga
++ U+005C > U+110B9   c \ Virama / Halant
++ 'x' > U+110B9      c Virama / Halant
++ '`' > U+110BA   c 𑂺 Nukta
++ '@' > U+110BB   c 𑂻 Abbreviation sign
++ '$' > U+110BC   c 𑂼 Enumeration sign
++ '#' > U+110BD   c 𑂽 Number sign
++ '^' > U+110CD   c 𑃍 Number sign above
+U+110C0 + '|' > U+110C1   c || -> 𑃁 Double danda
++ '|' > U+110C0   c |  -> 𑃀 Danda
+U+110BE + ']' > U+110BF   c ]] -> 𑂿 Double section mark
++ ']' > U+110BE   c ]  -> 𑂾 Section mark
